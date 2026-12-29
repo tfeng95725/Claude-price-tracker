@@ -262,5 +262,11 @@
     "name": "Gap Dress (pid 898568012)",
     "url": "https://www.gap.com/browse/product.do?pid=898568012&vid=1",
     "reason": "the site returned a bot-check/CAPTCHA page"
+  },
+  {
+    "when": "2026-12-29T16:17:53.578034+00:00",
+    "name": "Gap Dress (pid 898568012)",
+    "url": "https://www.gap.com/browse/product.do?pid=898568012&vid=1",
+    "reason": "the site returned a bot-check/CAPTCHA page"
   }
 ]
